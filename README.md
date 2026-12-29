@@ -1,4 +1,4 @@
-# WHOanthro (discontinued)
+# WHOanthro (discontinued) <img src="man/figures/logo.png" align="right" height="139" alt="whoanthro logo" />
 
 **This package is no longer maintained.** Use `who_z()` in
 [cdcanthro](https://CRAN.R-project.org/package=cdcanthro), which calculates
